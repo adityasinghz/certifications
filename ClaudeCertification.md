@@ -1,4 +1,4 @@
-# AI Agent & LLM Engineering Questionnaire
+# Claude Certified Architect - Foundation 
 
 **1) Your agent uses three tools: `get_property_details(property_id)` returns data including street address, `get_price_history(property_id)` returns historical pricing, and `get_neighborhood_info(address)` returns area statistics. You observe that `get_neighborhood_info` always requires calling `get_property_details` first just to extract the address, even when users specify the property by ID. This creates unnecessary latency and failure coupling. What tool design change best addresses this?**
 * A) Consolidate into a single `get_property_with_neighborhood(property_id)` tool returning both datasets.
